@@ -1,0 +1,15 @@
+{
+  "name": "playwright-assignments",
+  "version": "1.0.0",
+  "description": "- (playwright / playwright-core): The browser automation engine that opens browsers, clicks buttons, fills forms, and reads pages. Used for General browser scripts, scraping, or plugging Playwright into another test setup.",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11"
+  }
+}
